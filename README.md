@@ -203,5 +203,5 @@ Este proyecto incluye:
 
 ---
 
-Desarrollado para la comunidad de desarrolladores junior
-# crud-usuarios
+Desarrollado por Trolsan
+
